@@ -1,0 +1,48 @@
+# Create a comprehensive .gitignore
+@"
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Project specific
+*.log
+.env
+*.db
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Share and etc folders (generated)
+share/
+etc/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

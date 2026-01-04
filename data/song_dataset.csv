@@ -1,0 +1,6 @@
+id,title,artist,emotion,valence,energy,spotify_url
+1,Butta Bomma,Armaan Malik,happy,0.95,0.85,https://open.spotify.com/search/Butta%20Bomma
+2,Samajavaragamana,Sid Sriram,calm,0.8,0.45,https://open.spotify.com/search/Samajavaragamana
+3,Maate Vinadhuga,Sid Sriram,sad,0.35,0.4,https://open.spotify.com/search/Maate%20Vinadhuga
+4,Pratidhwani,Anirudh Ravichander,angry,0.55,0.95,https://open.spotify.com/search/Pratidhwani
+5,Yuvathaku Palikina,AR Rahman,excited,0.78,0.88,https://open.spotify.com/search/Yuvathaku%20Palikina
